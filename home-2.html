@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalLogistics Enterprise — Corporate Solutions</title>
+    <meta name="description"
+        content="Enterprise-grade logistics infrastructure for large-scale corporate operations. Security, reliability, and global reach.">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/responsive-fixes.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/enterprise.css">
+    <link rel="stylesheet" href="assets/css/responsive-fixes.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M448 341.37V170.61A32 32 0 00432.11 143l-152.11-88.42a32 32 0 00-32 0L95.89 143A32 32 0 0080 170.61v170.76a32 32 0 0015.89 27.61l152.11 88.42a32 32 0 0032 0l152.11-88.42A32 32 0 00448 341.37z' fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'/><path fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32' d='M86.42 153.48l169.58 98.52 169.58-98.52M256 439.81V252'/></svg>">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <ion-icon name="cube-outline" class="logo-icon"></ion-icon>
+                <span class="logo-text">GLOBAL<span>LOGISTICS</span></span>
+            </a>
+
+            <nav class="nav-desktop">
+                <div class="dropdown">
+                    <button class="dropdown-toggle">Home <ion-icon name="chevron-down-outline"
+                            style="font-size:0.7rem"></ion-icon></button>
+                    <div class="dropdown-menu">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2 — Enterprise</a>
+                    </div>
+                </div>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <div class="dropdown">
+                    <button class="dropdown-toggle">Dashboards <ion-icon name="chevron-down-outline"
+                            style="font-size:0.7rem"></ion-icon></button>
+                    <div class="dropdown-menu">
+                        <a href="user-dashboard.html">User Dashboard</a>
+                        <a href="admin-dashboard.html">Admin Dashboard</a>
+                    </div>
+                </div>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" title="Toggle Dark/Light Mode">
+                    <ion-icon name="moon-outline"></ion-icon>
+                </button>
+                <button id="rtl-toggle" class="rtl-toggle" title="Toggle RTL/LTR">
+                    <ion-icon name="globe-outline"></ion-icon>
+                </button>
+                
+                <a href="login.html" class="header-login">Login</a>
+                <a href="signup.html" class="header-register">Register</a>
+                <button id="menu-btn" class="menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <button class="mobile-dropdown-toggle" data-target="mob-home-dd2">Home <ion-icon name="chevron-down-outline"
+                style="font-size:0.7rem"></ion-icon></button>
+        <div id="mob-home-dd2" class="mobile-dropdown-content">
+            <a href="index.html">Home 1</a>
+            <a href="home-2.html">Home 2 — Enterprise</a>
+        </div>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <button class="mobile-dropdown-toggle" data-target="mob-dash-dd">Dashboards <ion-icon
+                name="chevron-down-outline" style="font-size:0.7rem"></ion-icon></button>
+        <div id="mob-dash-dd" class="mobile-dropdown-content"><a href="user-dashboard.html">User Dashboard</a><a
+                href="admin-dashboard.html">Admin Dashboard</a></div>
+        <a href="contact.html">Contact</a>
+        <div class="mobile-auth">
+            <a href="login.html" class="btn btn-outline-light" style="width:100%;">Login</a>
+            <a href="signup.html" class="btn btn-primary" style="width:100%;">Register</a>
+        </div>
+    </div>
+
+    <main class="flex-grow">
+
+
+            <!-- ===== ENTERPRISE HERO (Split Layout) ===== -->
+            <section class="enterprise-hero" style="text-align: center;">
+                <div class="container">
+                    <div class="enterprise-hero-grid" style="grid-template-columns: 1fr; justify-items: center;">
+                        <div style="max-width: 800px; margin: 0 auto;">
+                            <span class="label-tag">Enterprise Logistics Partner</span>
+                            <h1 style="color: var(--clr-white-fixed);">Global Infrastructure for <span
+                                    class="text-accent">Operational Access</span></h1>
+                            <p class="enterprise-hero-desc" style="margin-left: auto; margin-right: auto;">End-to-end
+                                supply chain solutions built for security,
+                                reliability,
+                                and global operational excellence. Partner with a leader in enterprise delivery.</p>
+                            <div style="display:flex; gap: var(--sp-4); flex-wrap:wrap; justify-content: center;">
+                                <a href="contact.html" class="btn btn-primary">Schedule a Partnership Audit</a>
+                                <a href="services.html" class="btn btn-outline-light">Explore Fleet Capabilities</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== LARGE KPI METRICS ===== -->
+            <section class="enterprise-kpi-grid">
+                <div class="container">
+                    <div class="kpi-item">
+                        <span class="kpi-value">500M+</span>
+                        <span class="kpi-label">Packages Annually</span>
+                    </div>
+                    <div class="kpi-item">
+                        <span class="kpi-value">99.9%</span>
+                        <span class="kpi-label">SLA Compliance</span>
+                    </div>
+                    <div class="kpi-item">
+                        <span class="kpi-value">220+</span>
+                        <span class="kpi-label">Global Trade Hubs</span>
+                    </div>
+                    <div class="kpi-item">
+                        <span class="kpi-value">ZERO</span>
+                        <span class="kpi-label">Security Breaches</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== NETWORK COVERAGE (Visualization) ===== -->
+            <section class="network-section">
+                <div class="container">
+                    <div class="section-intro">
+                        <span class="label-tag" style="color: var(--clr-accent);">Network</span>
+                        <h2 style="color: var(--clr-white-fixed);">Global Reach, Local Expertise</h2>
+                        <p style="color: rgba(255,255,255,0.6); max-width:600px; margin-inline: auto;">Our optimized
+                            lanes
+                            connect key industrial centers across 6 continents with dedicated asset-based networks.</p>
+                    </div>
+                    <div class="network-map">
+                        <svg viewBox="0 0 1000 500" class="network-svg" preserveAspectRatio="xMidYMid slice">
+                            <!-- Background Map Dots (Abstract) -->
+                            <g class="map-dots" fill="rgba(255,255,255,0.05)">
+                                <circle cx="200" cy="150" r="2" />
+                                <circle cx="220" cy="160" r="2" />
+                                <circle cx="240" cy="140" r="2" />
+                                <circle cx="280" cy="180" r="2" />
+                                <circle cx="350" cy="120" r="2" />
+                                <circle cx="450" cy="250" r="2" />
+                                <circle cx="550" cy="150" r="2" />
+                                <circle cx="650" cy="300" r="2" />
+                                <circle cx="750" cy="200" r="2" />
+                                <circle cx="850" cy="350" r="2" />
+                                <circle cx="900" cy="100" r="2" />
+                                <!-- Add more dots for a denser map feel -->
+                            </g>
+
+                            <!-- Connection Lanes -->
+                            <g class="lanes" fill="none" stroke="var(--clr-accent)" stroke-width="1"
+                                stroke-opacity="0.3">
+                                <path d="M200,150 Q400,50 600,150" class="lane-path" />
+                                <path d="M200,150 Q450,300 700,200" class="lane-path" />
+                                <path d="M600,150 Q750,100 900,100" class="lane-path" />
+                                <path d="M600,150 Q700,250 850,350" class="lane-path" />
+                                <path d="M500,250 Q700,250 900,100" class="lane-path" />
+                            </g>
+
+                            <!-- Pulse Points (Hubs) -->
+                            <g class="hubs">
+                                <circle cx="200" cy="150" r="4" fill="var(--clr-accent)">
+                                    <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite" />
+                                    <animate attributeName="opacity" values="1;0.4;1" dur="3s"
+                                        repeatCount="indefinite" />
+                                </circle>
+                                <circle cx="600" cy="150" r="4" fill="var(--clr-accent)">
+                                    <animate attributeName="r" values="4;7;4" dur="4s" repeatCount="indefinite" />
+                                    <animate attributeName="opacity" values="1;0.4;1" dur="4s"
+                                        repeatCount="indefinite" />
+                                </circle>
+                                <circle cx="900" cy="100" r="4" fill="var(--clr-accent)">
+                                    <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite" />
+                                    <animate attributeName="opacity" values="1;0.4;1" dur="2.5s"
+                                        repeatCount="indefinite" />
+                                </circle>
+                                <circle cx="850" cy="350" r="4" fill="var(--clr-accent)">
+                                    <animate attributeName="r" values="4;7;4" dur="5s" repeatCount="indefinite" />
+                                    <animate attributeName="opacity" values="1;0.4;1" dur="5s"
+                                        repeatCount="indefinite" />
+                                </circle>
+                            </g>
+                        </svg>
+                        <div class="network-overlay">
+                            <div class="network-stat">
+                                <span class="stat-num">240+</span>
+                                <span class="stat-txt">Lanes Open</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== INDUSTRY SOLUTIONS ===== -->
+            <section class="section">
+                <div class="container">
+                    <div class="section-intro">
+                        <span class="label-tag">Verticals</span>
+                        <h2>Specialized Industry Solutions</h2>
+                        <p>Logistics frameworks engineered for your sector's unique complexities.</p>
+                    </div>
+                    <div class="industry-solution-grid">
+                        <div class="industry-solution-card">
+                            <h3><ion-icon name="medkit-outline" style="color:#e11d48"></ion-icon> Healthcare & Life
+                                Sciences
+                            </h3>
+                            <p>GDP-compliant, temperature-controlled transit for pharmaceuticals, vaccines, and highly
+                                sensitive medical equipment.</p>
+                        </div>
+                        <div class="industry-solution-card">
+                            <h3><ion-icon name="car-sport-outline" style="color:#2563eb"></ion-icon> Automotive & Heavy
+                                Industry</h3>
+                            <p>Just-in-Time (JIT) delivery models, sequenced line feeding, and tier-1 supplier
+                                consolidation
+                                for manufacturing efficiency.</p>
+                        </div>
+                        <div class="industry-solution-card">
+                            <h3><ion-icon name="cart-outline" style="color:#16a34a"></ion-icon> Global E-Commerce Scale
+                            </h3>
+                            <p>High-volume fulfillment, seamless last-mile integration, and intelligent reverse
+                                logistics for
+                                cross-border retail leaders.</p>
+                        </div>
+                        <div class="industry-solution-card">
+                            <h3><ion-icon name="hardware-chip-outline" style="color:#4b5563"></ion-icon> High-Tech &
+                                Electronics
+                            </h3>
+                            <p>Ultra-secure, TAPA-certified transit for high-value components with integrated
+                                serial-level
+                                tracking and insurance.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CASE STUDY PREVIEW ===== -->
+            <section class="section bg-surface">
+                <div class="container">
+                    <div class="section-intro">
+                        <span class="label-tag">Success Stories</span>
+                        <h2>Enterprise Impact</h2>
+                    </div>
+                    <div class="case-study-preview">
+                        <div class="case-study-image">
+                            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?q=80&w=1000&auto=format&fit=crop"
+                                alt="Logistics Optimization Case Study">
+                        </div>
+                        <div class="case-study-content">
+                            <span class="label-tag" style="background:#e0e7ff; color:#4338ca;">Global Tech Giant</span>
+                            <h3>Optimizing a 50-Country Supply Chain for 30% Efficiency Gain</h3>
+                            <p>By integrating our AI-powered hub network, TechStream Inc. reduced transit times by 48
+                                hours
+                                while maintaining 100% compliance with local trade regulations.</p>
+                            <div class="case-study-results">
+                                <div class="result-item">
+                                    <span class="result-item-value">30%</span>
+                                    <span class="result-item-label">Cost Reduction</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-item-value">99.8%</span>
+                                    <span class="result-item-label">On-Time Accuracy</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-outline-dark" style="margin-top:var(--sp-8);">Read Case Study</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== TECHNOLOGY & INFRASTRUCURE ===== -->
+            <section class="section">
+                <div class="container">
+                    <div class="split-section">
+                        <div>
+                            <span class="label-tag">Infrastructure</span>
+                            <h2>Technology-First Logistics</h2>
+                            <p style="margin-bottom: var(--sp-6);">Our Enterprise Visibility Platform (EVP) provides
+                                serial-level tracking and predictive risk assessment for mission-critical shipments.</p>
+                            <ul class="check-list">
+                                <li><span class="check-icon"><ion-icon name="checkmark-outline"></ion-icon></span>
+                                    API/Edi Integration with ERP Systems</li>
+                                <li><span class="check-icon"><ion-icon name="checkmark-outline"></ion-icon></span>
+                                    Predictive AI for Route Resilience</li>
+                                <li><span class="check-icon"><ion-icon name="checkmark-outline"></ion-icon></span> 24/7
+                                    Global Security Operations Center</li>
+                            </ul>
+                        </div>
+                        <div class="dashboard-window">
+                            <div class="window-header">
+                                <span class="window-dot dot-red"></span>
+                                <span class="window-dot dot-yellow"></span>
+                                <span class="window-dot dot-green"></span>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop"
+                                alt="Enterprise Intelligence Dashboard" class="dashboard-image">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CORPORATE CTA ===== -->
+            <section class="cta-banner">
+                <div class="container">
+                    <h2>Design Your Enterprise Infrastructure</h2>
+                    <p>Consult with our lead logistics engineers to build a supply chain that scales with your ambition.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary">Contact Corporate Sales</a>
+                </div>
+            </section>
+
+
+        </main>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo" style="margin-bottom: var(--sp-4);">
+                            <ion-icon name="cube-outline" class="logo-icon"></ion-icon>
+                            <span class="logo-text">GLOBAL<span>LOGISTICS</span></span>
+                        </a>
+                        <p>Enterprise-grade logistics solutions for the modern world.</p>
+                        <div class="footer-social">
+                            <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                            <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="#">Investor Relations</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Solutions</h4>
+                        <ul>
+                            <li><a href="services.html">Supply Chain</a></li>
+                            <li><a href="services.html">Cold Chain</a></li>
+                            <li><a href="services.html">Last Mile</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Admin</h4>
+                        <ul>
+                            <li><a href="admin-dashboard.html">Employee Login</a></li>
+                            <li><a href="contact.html">Support</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    &copy; 2026 GlobalLogistics. All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+        <script src="assets/js/main.js"></script>
+</body>
+
+</html>

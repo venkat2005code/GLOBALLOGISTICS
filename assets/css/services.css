@@ -1,0 +1,311 @@
+/* ============================================
+   SERVICES PAGE CSS
+   ============================================ */
+
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--sp-8);
+}
+
+.service-card {
+    background: var(--clr-white);
+    border: 1px solid var(--clr-border-light);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: transform var(--tr-base), box-shadow var(--tr-base), border-color var(--tr-base);
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--clr-accent);
+}
+
+.service-card-header {
+    background: linear-gradient(135deg, var(--clr-navy) 0%, var(--clr-navy-mid) 100%);
+    padding: var(--sp-8) var(--sp-6);
+    text-align: center;
+    color: var(--clr-white-fixed);
+}
+
+.service-card-header ion-icon {
+    font-size: 2.5rem;
+    color: var(--clr-accent);
+    margin-bottom: var(--sp-4);
+    display: block;
+}
+
+.service-card-header h3 {
+    color: var(--clr-white-fixed);
+    margin-bottom: 0;
+    font-size: 1.25rem;
+}
+
+.service-card-body {
+    padding: var(--sp-6);
+}
+
+.service-card-body p {
+    font-size: 0.95rem;
+    margin-bottom: var(--sp-4);
+}
+
+.service-card-body ul {
+    margin-bottom: var(--sp-4);
+}
+
+.service-card-body ul li {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    margin-bottom: var(--sp-2);
+    font-size: 0.9rem;
+    color: var(--clr-text-mid);
+}
+
+.service-card-body ul li ion-icon {
+    color: var(--clr-accent);
+    font-size: 1rem;
+}
+
+/* --- HOW IT WORKS (Process) --- */
+.process-section {
+    padding: var(--sp-12) 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--sp-8);
+    position: relative;
+    z-index: 2;
+}
+
+.process-step {
+    position: relative;
+    padding: var(--sp-6);
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--clr-border-light);
+    border-radius: var(--radius-lg);
+    transition: transform var(--tr-base), box-shadow var(--tr-base);
+}
+
+.process-step:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--clr-accent);
+}
+
+.process-number {
+    font-family: var(--ff-heading);
+    font-size: 3rem;
+    font-weight: 900;
+    color: rgba(232, 163, 23, 0.15);
+    position: absolute;
+    top: var(--sp-2);
+    right: var(--sp-4);
+    line-height: 1;
+}
+
+.process-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--clr-navy), var(--clr-navy-mid));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--sp-4);
+    color: var(--clr-accent);
+    font-size: 1.5rem;
+    box-shadow: 0 4px 12px rgba(10, 25, 47, 0.2);
+}
+
+.process-step h3 {
+    font-size: 1.1rem;
+    margin-bottom: var(--sp-2);
+    color: var(--clr-heading);
+}
+
+.process-step p {
+    font-size: 0.9rem;
+    color: var(--clr-text-mid);
+    line-height: 1.5;
+}
+
+[data-theme="dark"] .process-section .process-step {
+    background: var(--clr-surface);
+}
+
+[data-theme="dark"] .process-section .process-number {
+    color: rgba(255, 255, 255, 0.05);
+}
+
+/* --- GLOBAL STATS BANNER --- */
+.stats-banner {
+    background: var(--clr-navy);
+    color: var(--clr-white-fixed);
+    padding: var(--sp-12) 0;
+    margin: var(--sp-12) 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background flourish */
+.stats-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -10%;
+    width: 50%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(232, 163, 23, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--sp-8);
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.stat-item h3 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--clr-accent);
+    margin-bottom: var(--sp-1);
+    line-height: 1;
+}
+
+.stat-item p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-divider {
+    width: 60px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: var(--sp-4) auto 0;
+    border-radius: 2px;
+}
+
+/* --- FEATURED SERVICES (Zig-Zag) --- */
+.featured-services {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-16);
+    margin-bottom: var(--sp-16);
+}
+
+.service-featured {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-12);
+}
+
+.service-featured-content {
+    flex: 1;
+}
+
+.service-featured-visual {
+    flex: 1;
+    height: 350px;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 100%);
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.feature-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform var(--tr-slow);
+}
+
+.service-featured:hover .feature-img {
+    transform: scale(1.05);
+    /* Subtle zoom effect */
+}
+
+/* Placeholder for image generation or visual interest */
+.feature-placeholder-gradient {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, var(--clr-navy) 0%, var(--clr-navy-mid) 100%);
+    opacity: 0.1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-icon-large {
+    font-size: 8rem;
+    color: rgba(10, 25, 47, 0.05);
+    /* Faint navy icon */
+}
+
+/* Reverse layout for even items */
+.service-featured:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.service-featured h2 {
+    font-size: 2rem;
+    margin-bottom: var(--sp-4);
+    color: var(--clr-heading); /* Changed from --clr-navy to be theme-aware */
+}
+
+.service-featured p {
+    font-size: 1.1rem;
+    color: var(--clr-text);
+    margin-bottom: var(--sp-6);
+    line-height: 1.6;
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-4);
+    margin-bottom: var(--sp-8);
+}
+
+.feature-list li {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    font-weight: 500;
+    color: var(--clr-text); /* Changed from --clr-heading to be more body-text like, or clr-heading if preferred */
+}
+
+.feature-list li ion-icon {
+    color: var(--clr-accent);
+    font-size: 1.2rem;
+}
+
+@media (max-width: 900px) {
+
+    .service-featured,
+    .service-featured:nth-child(even) {
+        flex-direction: column;
+        gap: var(--sp-8);
+    }
+
+    .service-featured-visual {
+        width: 100%;
+        height: 250px;
+    }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account — GlobalLogistics</title>
+    <meta name="description"
+        content="Join GlobalLogistics to manage your supply chain and access our global logistics network.">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/responsive-fixes.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+    <link rel="stylesheet" href="assets/css/responsive-fixes.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M448 341.37V170.61A32 32 0 00432.11 143l-152.11-88.42a32 32 0 00-32 0L95.89 143A32 32 0 0080 170.61v170.76a32 32 0 0015.89 27.61l152.11 88.42a32 32 0 0032 0l152.11-88.42A32 32 0 00448 341.37z' fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'/><path fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32' d='M86.42 153.48l169.58 98.52 169.58-98.52M256 439.81V252'/></svg>">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body class="login-page">
+
+    <div class="auth-container">
+        <!-- Left Side: Form -->
+        <div class="auth-form-side">
+            <!-- RTL Toggle -->
+            <button id="theme-toggle" class="theme-toggle login-rtl" title="Toggle Dark/Light Mode" style="inset-inline-end: calc(var(--sp-6) + 60px); border: none; cursor: pointer;">
+                <ion-icon name="moon-outline"></ion-icon>
+            </button>
+            <button id="rtl-toggle" class="rtl-toggle login-rtl" title="Toggle RTL/LTR" style="border: none; cursor: pointer;">
+                <ion-icon name="globe-outline"></ion-icon>
+            </button>
+            
+
+            <div class="login-header">
+                <a href="index.html" class="logo">
+                    <ion-icon name="cube-outline" class="logo-icon"></ion-icon>
+                    <span class="logo-text">GLOBAL<span>LOGISTICS</span></span>
+                </a>
+                <h1>Start your journey</h1>
+                <p>Join thousands of enterprise clients shipping globally.</p>
+            </div>
+
+            <form>
+                <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-4);">
+                    <div class="form-group">
+                        <label class="form-label" for="signup-first-name">First Name</label>
+                        <input type="text" class="form-input" id="signup-first-name" placeholder="First Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="signup-last-name">Last Name</label>
+                        <input type="text" class="form-input" id="signup-last-name" placeholder="Last Name" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="signup-email">Email Address</label>
+                    <input type="email" class="form-input" id="signup-email" placeholder="name@company.com" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="signup-password">Password</label>
+                    <input type="password" class="form-input" id="signup-password" placeholder="••••••••" required>
+                </div>
+                <div class="login-actions">
+                    <label style="display:flex; align-items:center; gap:8px;">
+                        <input type="checkbox" required> I agree to the <a href="#">Terms of Service</a>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary">Create Account</button>
+            </form>
+
+            <div class="login-footer">
+                <p>Already have an account? <a href="login.html">Sign In</a></p>
+            </div>
+        </div>
+
+        <!-- Right Side: Image -->
+        <div class="auth-image-side">
+            <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1000&auto=format&fit=crop"
+                alt="Global Delivery Network" loading="lazy">
+            <div class="auth-overlay">
+                <h2 style="color: white;">Scale Your Reach.<br>Simplify Delivery.</h2>
+                <p style="color: white;">Connect with a network that spans 220+ countries and territories. Your
+                    logistics, optimized.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

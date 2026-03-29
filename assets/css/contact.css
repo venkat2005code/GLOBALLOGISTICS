@@ -1,0 +1,198 @@
+/* ============================================
+   CONTACT PAGE REFACTOR — Enterprise Grade
+   ============================================ */
+
+/* 1. Content Hierarchy & Sections */
+.contact-section {
+    padding: var(--sp-20) 0;
+}
+
+.section-header-centered {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto var(--sp-12);
+}
+
+.section-header-centered h2 {
+    font-size: 2.25rem;
+    margin-bottom: var(--sp-4);
+}
+
+/* 2. Structured Contact Paths (Triage) */
+.contact-paths {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--sp-8);
+    margin-bottom: var(--sp-20);
+}
+
+.path-card {
+    background: var(--clr-white);
+    padding: var(--sp-8);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--clr-border-light);
+    transition: all var(--tr-base);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.path-card:hover {
+    border-color: var(--clr-accent);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.path-icon {
+    width: 64px;
+    height: 64px;
+    background: rgba(232, 163, 23, 0.1);
+    color: var(--clr-accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin-bottom: var(--sp-6);
+}
+
+.path-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: var(--sp-3);
+}
+
+.path-card p {
+    font-size: 0.95rem;
+    color: var(--clr-text-mid);
+    margin-bottom: var(--sp-6);
+}
+
+/* 3. Centered Contact Form */
+.contact-form-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--clr-white);
+    padding: var(--sp-12);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--clr-border-light);
+}
+
+@media (max-width: 768px) {
+    .contact-form-wrapper {
+        padding: var(--sp-8) var(--sp-6);
+    }
+}
+
+/* 4. Operational Support Highlights */
+.operational-reliability {
+    background: var(--clr-navy-mid);
+    color: var(--clr-white-fixed);
+    padding: var(--sp-12) 0;
+    margin-top: var(--sp-20);
+    border-radius: var(--radius-lg);
+}
+
+.reliability-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--sp-12);
+    text-align: center;
+}
+
+.reliability-item h4 {
+    color: var(--clr-accent);
+    font-size: 1.5rem;
+    margin-bottom: var(--sp-2);
+}
+
+.reliability-item p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+}
+
+/* 5. Global Presence (Offices) */
+.presence-section {
+    padding: var(--sp-20) 0;
+}
+
+.presence-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--sp-12);
+    align-items: start;
+}
+
+.hq-card {
+    background: var(--clr-navy);
+    color: var(--clr-white-fixed);
+    padding: var(--sp-10);
+    border-radius: var(--radius-lg);
+}
+
+.hq-card h4 {
+    color: var(--clr-accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+    margin-bottom: var(--sp-4);
+}
+
+.hq-address {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    margin-bottom: var(--sp-6);
+}
+
+.regional-offices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--sp-6);
+}
+
+.office-item {
+    padding: var(--sp-6);
+    background: var(--clr-surface);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--clr-border-light);
+}
+
+.office-item h5 {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    margin-bottom: var(--sp-2);
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.1rem;
+}
+
+.contact-info-item ion-icon {
+    color: var(--clr-accent);
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+
+    .contact-paths,
+    .reliability-grid {
+        grid-template-columns: 1fr;
+        gap: var(--sp-6);
+    }
+}
+
+@media (max-width: 768px) {
+    .presence-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .regional-offices {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalLogistics — Enterprise Delivery Solutions</title>
+    <meta name="description"
+        content="Reliable, fast, and technology-driven logistics and courier services for enterprise and corporate clients worldwide.">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/responsive-fixes.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M448 341.37V170.61A32 32 0 00432.11 143l-152.11-88.42a32 32 0 00-32 0L95.89 143A32 32 0 0080 170.61v170.76a32 32 0 0015.89 27.61l152.11 88.42a32 32 0 0032 0l152.11-88.42A32 32 0 00448 341.37z' fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'/><path fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32' d='M86.42 153.48l169.58 98.52 169.58-98.52M256 439.81V252'/></svg>">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <ion-icon name="cube-outline" class="logo-icon"></ion-icon>
+                <span class="logo-text">GLOBAL<span>LOGISTICS</span></span>
+            </a>
+
+            <nav class="nav-desktop">
+                <div class="dropdown">
+                    <button class="dropdown-toggle">Home <ion-icon name="chevron-down-outline"
+                            style="font-size:0.7rem"></ion-icon></button>
+                    <div class="dropdown-menu">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2 — Enterprise</a>
+                    </div>
+                </div>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <div class="dropdown">
+                    <button class="dropdown-toggle">Dashboards <ion-icon name="chevron-down-outline"
+                            style="font-size:0.7rem"></ion-icon></button>
+                    <div class="dropdown-menu">
+                        <a href="user-dashboard.html">User Dashboard</a>
+                        <a href="admin-dashboard.html">Admin Dashboard</a>
+                    </div>
+                </div>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" title="Toggle Dark/Light Mode">
+                    <ion-icon name="moon-outline"></ion-icon>
+                </button>
+                <button id="rtl-toggle" class="rtl-toggle" title="Toggle RTL/LTR">
+                    <ion-icon name="globe-outline"></ion-icon>
+                </button>
+                
+                <a href="login.html" class="header-login">Login</a>
+                <a href="signup.html" class="header-register">Register</a>
+                <button id="menu-btn" class="menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <button class="mobile-dropdown-toggle" data-target="mob-home-dd">Home <ion-icon name="chevron-down-outline"
+                style="font-size:0.7rem"></ion-icon></button>
+        <div id="mob-home-dd" class="mobile-dropdown-content">
+            <a href="index.html">Home 1</a>
+            <a href="home-2.html">Home 2 — Enterprise</a>
+        </div>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <button class="mobile-dropdown-toggle" data-target="mob-dash-dd">Dashboards <ion-icon
+                name="chevron-down-outline" style="font-size:0.7rem"></ion-icon></button>
+        <div id="mob-dash-dd" class="mobile-dropdown-content"><a href="user-dashboard.html">User Dashboard</a><a
+                href="admin-dashboard.html">Admin Dashboard</a></div>
+        <a href="contact.html">Contact</a>
+        <div class="mobile-auth">
+            <a href="login.html" class="btn btn-outline-light" style="width:100%;">Login</a>
+            <a href="signup.html" class="btn btn-primary" style="width:100%;">Register</a>
+        </div>
+    </div>
+
+    <main class="flex-grow">
+
+
+            <!-- ===== HERO (Conversion Focused) ===== -->
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-centered">
+                        <span class="label-tag">Fast. Reliable. Worldwide.</span>
+                        <h1>Ship Anything, <span class="highlight">Anywhere</span> in Minutes.</h1>
+                        <p class="hero-desc">The easiest way to send packages across the globe. Real-time tracking,
+                            upfront
+                            pricing, and doorstep pickup.</p>
+
+                        <div class="hero-tracking">
+                            <input type="text" placeholder="Enter tracking number (e.g. GL-2026-78432)"
+                                id="tracking-input">
+                            <button class="btn btn-primary" id="tracking-btn">Track Package</button>
+                        </div>
+
+                        <div class="hero-buttons" style="justify-content: center;">
+                            <a href="contact.html" class="btn btn-primary">Start a Shipment</a>
+                            <a href="services.html" class="btn btn-outline-light">Estimate Cost</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== BENEFITS GRID ===== -->
+            <section class="section">
+                <div class="container">
+                    <div class="section-intro">
+                        <span class="label-tag">Why Choose Us</span>
+                        <h2>Logistics Made Simple</h2>
+                        <p>Designed for individuals and small businesses who need speed without the complexity.</p>
+                    </div>
+                    <div class="services-grid">
+                        <div class="card">
+                            <div class="card-icon"><ion-icon name="flash-outline"></ion-icon></div>
+                            <h3>Ultra-Fast Delivery</h3>
+                            <p>Same-day and next-day options across most major cities with 99.8% on-time rate.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><ion-icon name="shield-checkmark-outline"></ion-icon></div>
+                            <h3>Secure & Guaranteed</h3>
+                            <p>Every shipment is insured and tracked with tamper-proof digital seals.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><ion-icon name="cash-outline"></ion-icon></div>
+                            <h3>Affordable Rates</h3>
+                            <p>Transparent pricing with no hidden fees. Pay only for what you ship.</p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+                            <h3>Manage on the Go</h3>
+                            <p>Track, redirect, and manage all your shipments from our mobile-friendly dashboard.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== HOW IT WORKS (Process) ===== -->
+            <section class="section bg-surface">
+                <div class="container">
+                    <div class="section-intro">
+                        <span class="label-tag">Process</span>
+                        <h2>Three Steps to Delivery</h2>
+                        <p>We've streamlined shipping to save you time and hassle.</p>
+                    </div>
+
+                    <!-- Re-using process-steps from earlier components if available, or styling here -->
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="process-step-number">01</div>
+                            <div class="process-step-icon"><ion-icon name="create-outline"></ion-icon></div>
+                            <h3>Book Online</h3>
+                            <p>Enter your details, choose your speed, and get an instant quote in seconds.</p>
+                        </div>
+                        <div class="process-step-arrow"><ion-icon name="arrow-forward-outline"></ion-icon></div>
+                        <div class="process-step">
+                            <div class="process-step-number">02</div>
+                            <div class="process-step-icon"><ion-icon name="car-outline"></ion-icon></div>
+                            <h3>We Pick Up</h3>
+                            <p>A courier arrives at your doorstep at your chosen time. No need to visit a center.</p>
+                        </div>
+                        <div class="process-step-arrow"><ion-icon name="arrow-forward-outline"></ion-icon></div>
+                        <div class="process-step">
+                            <div class="process-step-number">03</div>
+                            <div class="process-step-icon"><ion-icon name="home-outline"></ion-icon></div>
+                            <h3>Relax, It's Delivered</h3>
+                            <p>Follow your package in real-time until it safely reaches its destination.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== TESTIMONIALS (Small-Business/Individual Focus) ===== -->
+            <section class="section">
+                <div class="container">
+                    <div class="section-intro">
+                        <span class="label-tag">Reviews</span>
+                        <h2>Loved by Thousands</h2>
+                    </div>
+                    <div class="reviews-carousel-wrapper" style="position: relative;">
+                        <!-- Custom Review Carousel Navigation (added via JS logic for Back/Next, but we place buttons here for layout if preferred, or below. Let's place them below the grid for simpler styling, or side by side.) -->
+                        
+                        <div class="testimonials-grid" id="reviews-carousel">
+                            <div class="testimonial-card">
+                            <p class="testimonial-text">"I send handmade crafts to customers worldwide. GlobalLogistics
+                                makes international shipping feel as easy as sending a local letter."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">AM</div>
+                                <div>
+                                    <div class="author-name">Anna Meyers</div>
+                                    <div class="author-role">E-commerce Seller</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"The tracking is incredible. I always know exactly where my
+                                package
+                                is, which gives me peace of mind when sending urgent documents."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">LK</div>
+                                <div>
+                                    <div class="author-name">Liam Knight</div>
+                                    <div class="author-role">Freelance Designer</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"Best courier service I've used. Doorstep pickup saved me so
+                                much
+                                time during my move. Highly professional staff."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">SR</div>
+                                <div>
+                                    <div class="author-name">Sarah Reed</div>
+                                    <div class="author-role">Individual Shipper</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"Excellent service! The package arrived on time and in perfect
+                                condition. Will definitely use again."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">JD</div>
+                                <div>
+                                    <div class="author-name">John Doe</div>
+                                    <div class="author-role">Business Owner</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"Reliable and fast. I use GlobalLogistics for all my business
+                                shipments and they never disappoint."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">MB</div>
+                                <div>
+                                    <div class="author-name">Michael Brown</div>
+                                    <div class="author-role">Online Retailer</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"Great customer support and easy-to-use platform. Highly
+                                recommended for small businesses."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">ED</div>
+                                <div>
+                                    <div class="author-name">Emily Davis</div>
+                                    <div class="author-role">Startup Founder</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                        <div class="carousel-nav" style="display: flex; justify-content: center; gap: var(--sp-4); margin-top: var(--sp-8);">
+                            <button id="review-prev" class="btn btn-outline-dark" style="padding: 0.5rem 1rem;"><ion-icon name="chevron-back-outline"></ion-icon> Back</button>
+                            <button id="review-next" class="btn btn-outline-dark" style="padding: 0.5rem 1rem;">Next <ion-icon name="chevron-forward-outline"></ion-icon></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- ===== CTA BANNER (Home 1 Focus) ===== -->
+            <section class="cta-banner">
+                <div class="container">
+                    <h2>Ready to Send Your First Package?</h2>
+                    <p>Join thousands of happy customers who trust GlobalLogistics for their personal and business
+                        shipping.</p>
+                    <div style="display:flex; gap: var(--sp-4); justify-content:center; flex-wrap:wrap;">
+                        <a href="contact.html" class="btn btn-primary">Ship a Package Now</a>
+                        <a href="services.html" class="btn btn-outline-dark">Pricing Estimates</a>
+                    </div>
+                </div>
+            </section>
+
+
+        </main>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo" style="margin-bottom: var(--sp-4);">
+                            <ion-icon name="cube-outline" class="logo-icon"></ion-icon>
+                            <span class="logo-text">GLOBAL<span>LOGISTICS</span></span>
+                        </a>
+                        <p>Your trusted partner for secure, fast, and reliable courier services worldwide.</p>
+                        <div class="footer-social">
+                            <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                            <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="home-2.html">Enterprise</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">News</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="services.html">Express Delivery</a></li>
+                            <li><a href="services.html">Freight Shipping</a></li>
+                            <li><a href="services.html">Warehousing</a></li>
+                            <li><a href="services.html">Cold Chain</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    &copy; 2026 GlobalLogistics. All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+        <script src="assets/js/main.js"></script>
+</body>
+
+</html>

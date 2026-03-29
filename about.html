@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — GlobalLogistics</title>
+    <meta name="description"
+        content="Learn about GlobalLogistics — our mission, history, values, and the infrastructure that powers global delivery.">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="stylesheet" href="assets/css/responsive-fixes.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M448 341.37V170.61A32 32 0 00432.11 143l-152.11-88.42a32 32 0 00-32 0L95.89 143A32 32 0 0080 170.61v170.76a32 32 0 0015.89 27.61l152.11 88.42a32 32 0 0032 0l152.11-88.42A32 32 0 00448 341.37z' fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'/><path fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32' d='M86.42 153.48l169.58 98.52 169.58-98.52M256 439.81V252'/></svg>">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <ion-icon name="cube-outline" class="logo-icon"></ion-icon>
+                <span class="logo-text">GLOBAL<span>LOGISTICS</span></span>
+            </a>
+
+            <nav class="nav-desktop">
+                <div class="dropdown">
+                    <button class="dropdown-toggle">Home <ion-icon name="chevron-down-outline"
+                            style="font-size:0.7rem"></ion-icon></button>
+                    <div class="dropdown-menu">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2 — Enterprise</a>
+                    </div>
+                </div>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <div class="dropdown">
+                    <button class="dropdown-toggle">Dashboards <ion-icon name="chevron-down-outline"
+                            style="font-size:0.7rem"></ion-icon></button>
+                    <div class="dropdown-menu">
+                        <a href="user-dashboard.html">User Dashboard</a>
+                        <a href="admin-dashboard.html">Admin Dashboard</a>
+                    </div>
+                </div>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" title="Toggle Dark/Light Mode">
+                    <ion-icon name="moon-outline"></ion-icon>
+                </button>
+                <button id="rtl-toggle" class="rtl-toggle" title="Toggle RTL/LTR">
+                    <ion-icon name="globe-outline"></ion-icon>
+                </button>
+                
+                <a href="login.html" class="header-login">Login</a>
+                <a href="signup.html" class="header-register">Register</a>
+                <button id="menu-btn" class="menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <button class="mobile-dropdown-toggle" data-target="mob-home-dd">Home <ion-icon name="chevron-down-outline"
+                style="font-size:0.7rem"></ion-icon></button>
+        <div id="mob-home-dd" class="mobile-dropdown-content"><a href="index.html">Home 1</a><a href="home-2.html">Home
+                2</a></div>
+        <a href="about.html" class="active">About</a>
+        <a href="services.html">Services</a>
+        <button class="mobile-dropdown-toggle" data-target="mob-dash-dd">Dashboards <ion-icon
+                name="chevron-down-outline" style="font-size:0.7rem"></ion-icon></button>
+        <div id="mob-dash-dd" class="mobile-dropdown-content"><a href="user-dashboard.html">User Dashboard</a><a
+                href="admin-dashboard.html">Admin Dashboard</a></div>
+        <a href="contact.html">Contact</a>
+        <div class="mobile-auth">
+            <a href="login.html" class="btn btn-outline-light" style="width:100%;">Login</a>
+            <a href="signup.html" class="btn btn-primary" style="width:100%;">Register</a>
+        </div>
+    </div>
+
+    <main class="flex-grow">
+
+        <!-- ===== PAGE BANNER ===== -->
+        <section class="page-banner">
+            <div class="container">
+                <span class="label-tag">Corporate Profile</span>
+                <h1>Strategic Logistics <span class="text-accent">Sovereignty.</span></h1>
+                <p>GlobalLogistics is the architectural backbone of worldwide commerce, engineering resilient supply
+                    networks for the enterprise era.</p>
+            </div>
+        </section>
+
+        <!-- ===== EXECUTIVE SUMMARY (AUTHORITY) ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="authority-section">
+                    <span class="label-tag">Our Mandate</span>
+                    <h2 class="authority-title">Building the Infrastructural Trust of the Global Economy</h2>
+                    <blockquote class="authority-quote">
+                        "In a world of fragmented trade, we deliver speed as a standard and reliability as
+                        a non-negotiable asset. Our mission is to transform logistics from a cost center
+                        into a competitive advantage for every partner we serve."
+                    </blockquote>
+                </div>
+        </section>
+
+        <!-- ===== MISSION & PILLARS ===== -->
+        <section class="section bg-surface">
+            <div class="container">
+                <div class="about-split" style="margin-bottom: var(--sp-20);">
+                    <div>
+                        <span class="label-tag">Visionary Leadership</span>
+                        <h2>Connecting People through Precision</h2>
+                        <p>We enable global commerce by providing the most reliable, efficient, and secure logistics
+                            network in the world. We bridge distances and simplify supply chains for businesses of all
+                            sizes.</p>
+                        <div class="infra-stats">
+                            <div class="infra-stat">
+                                <span class="infra-stat-value">50+</span>
+                                <span class="infra-stat-label">Countries</span>
+                            </div>
+                            <div class="infra-stat">
+                                <span class="infra-stat-value">120+</span>
+                                <span class="infra-stat-label">Enterprise Hubs</span>
+                            </div>
+                            <div class="infra-stat">
+                                <span class="infra-stat-value">99.9%</span>
+                                <span class="infra-stat-label">Uptime</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="about-image-wrapper">
+                            <img src="/Users/venkatragavn/.gemini/antigravity/brain/6113ec11-ceb3-414a-8117-d43c2d7197e5/about_mission_v4_1770828779098.png"
+                                alt="GlobalLogistics Operations" class="about-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-intro">
+                    <span class="label-tag">Operational Depth</span>
+                    <h2>The Four Pillars of Excellence</h2>
+                </div>
+
+                <div class="pillar-grid">
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box"><ion-icon name="server" class="pillar-icon"></ion-icon></div>
+                        <h3>Infrastructure</h3>
+                        <p>Asset-based networks with redundant global capacity, ensuring flow regardless of market
+                            instability.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box"><ion-icon name="analytics" class="pillar-icon"></ion-icon></div>
+                        <h3>Intelligence</h3>
+                        <p>Proprietary AI routing and predictive analytics that mitigate risk before it reaches the
+                            supply chain.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box"><ion-icon name="shield-half" class="pillar-icon"></ion-icon></div>
+                        <h3>Security</h3>
+                        <p>Elite compliance standards (ISO, TAPA, C-TPAT) guarding every movement across borders.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box"><ion-icon name="leaf" class="pillar-icon"></ion-icon></div>
+                        <h3>Sustainability</h3>
+                        <p>Engineering the future of trade with green fleet transitions and carbon-neutral warehousing
+                            targets.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CORPORATE LEADERSHIP ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section-intro">
+                    <span class="label-tag">Governance</span>
+                    <h2>Executive Leadership</h2>
+                    <p>Guided by industry veterans with deep expertise in global trade and technology.</p>
+                </div>
+
+                <div class="leadership-grid">
+                    <!-- Leader 1 -->
+                    <div class="leader-card">
+                        <div class="leader-avatar-wrapper">
+                            <div class="leader-avatar">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=256&h=256&auto=format&fit=crop"
+                                    alt="James Dalton">
+                            </div>
+                        </div>
+                        <h3 class="leader-name">James Dalton</h3>
+                        <p class="leader-role">Chief Executive Officer</p>
+                    </div>
+
+                    <!-- Leader 2 -->
+                    <div class="leader-card">
+                        <div class="leader-avatar-wrapper">
+                            <div class="leader-avatar" style="border-color: var(--clr-accent);">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=256&h=256&auto=format&fit=crop"
+                                    alt="Sarah Knowles">
+                            </div>
+                        </div>
+                        <h3 class="leader-name">Sarah Knowles</h3>
+                        <p class="leader-role">Chief Operating Officer</p>
+                    </div>
+
+                    <!-- Leader 3 -->
+                    <div class="leader-card">
+                        <div class="leader-avatar-wrapper">
+                            <div class="leader-avatar">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=256&h=256&auto=format&fit=crop"
+                                    alt="Adrian Marcus">
+                            </div>
+                        </div>
+                        <h3 class="leader-name">Adrian Marcus</h3>
+                        <p class="leader-role">VP of Global Network</p>
+                    </div>
+
+                    <!-- Leader 4 -->
+                    <div class="leader-card">
+                        <div class="leader-avatar-wrapper">
+                            <div class="leader-avatar">
+                                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=256&h=256&auto=format&fit=crop"
+                                    alt="Lena Nilsson">
+                            </div>
+                        </div>
+                        <h3 class="leader-name">Lena Nilsson</h3>
+                        <p class="leader-role">Chief Technology Officer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GLOBAL REACH (HUBS) ===== -->
+        <section class="section bg-navy">
+            <div class="container">
+                <div class="section-intro">
+                    <span class="label-tag" style="color: var(--clr-accent);">Network Strategy</span>
+                    <h2 style="color: white;">Regional Strategic Hubs</h2>
+                    <p style="color: rgba(255,255,255,0.6);">Our physical footprint is strategically positioned in the
+                        world's most critical economic zones.</p>
+                </div>
+
+                <div class="hubs-grid">
+                    <div class="hub-card">
+                        <div class="hub-icon"><ion-icon name="business"></ion-icon></div>
+                        <h4>North America</h4>
+                        <p>New York (Global HQ), Los Angeles, Chicago.</p>
+                    </div>
+                    <div class="hub-card">
+                        <div class="hub-icon"><ion-icon name="globe"></ion-icon></div>
+                        <h4>Europe</h4>
+                        <p>London, Frankfurt, Paris, Rotterdam.</p>
+                    </div>
+                    <div class="hub-card">
+                        <div class="hub-icon"><ion-icon name="earth"></ion-icon></div>
+                        <h4>Asia Pacific</h4>
+                        <p>Singapore, Hong Kong, Tokyo, Sydney.</p>
+                    </div>
+                    <div class="hub-card">
+                        <div class="hub-icon"><ion-icon name="compass"></ion-icon></div>
+                        <h4>Middle East</h4>
+                        <p>Dubai Distribution Center, Riyadh.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== OUR JOURNEY (TIMELINE) ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section-intro">
+                    <span class="label-tag">Expansion History</span>
+                    <h2>A Tradition of Growth</h2>
+                    <p>Chronological milestones in our journey toward global logistics excellence.</p>
+                </div>
+                <div class="timeline timeline-growth">
+                    <div class="timeline-line"></div>
+
+                    <!-- 2010 -->
+                    <div class="timeline-item timeline-item-left">
+                        <div class="timeline-content" data-year="2010">
+                            <div class="timeline-year-mark">2010</div>
+                            <h3>Foundation</h3>
+                            <p>GlobalLogistics begins operations with a specific focus on cross-border North American
+                                trade.</p>
+                        </div>
+                        <div class="timeline-marker">
+                            <div class="timeline-marker-inner"></div>
+                        </div>
+                        <div class="timeline-empty"></div>
+                    </div>
+
+                    <!-- 2015 -->
+                    <div class="timeline-item timeline-item-right">
+                        <div class="timeline-empty"></div>
+                        <div class="timeline-marker">
+                            <div class="timeline-marker-inner"></div>
+                        </div>
+                        <div class="timeline-content" data-year="2015">
+                            <div class="timeline-year-mark">2015</div>
+                            <h3>Global Reach</h3>
+                            <p>Establishment of European and Asian headquarters, creating a circular global trade loop.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 2020 -->
+                    <div class="timeline-item timeline-item-left">
+                        <div class="timeline-content" data-year="2020">
+                            <div class="timeline-year-mark">2020</div>
+                            <h3>The Intelligence Pivot</h3>
+                            <p>Full digitization of the network with the launch of the Enterprise Intelligence
+                                Dashboard.</p>
+                        </div>
+                        <div class="timeline-marker">
+                            <div class="timeline-marker-inner"></div>
+                        </div>
+                        <div class="timeline-empty"></div>
+                    </div>
+
+                    <!-- 2024 -->
+                    <div class="timeline-item timeline-item-right">
+                        <div class="timeline-empty"></div>
+                        <div class="timeline-marker">
+                            <div class="timeline-marker-inner"></div>
+                        </div>
+                        <div class="timeline-content" data-year="2024">
+                            <div class="timeline-year-mark">2024</div>
+                            <h3>Operational Uptime</h3>
+                            <p>Achieved recognized status as a Tier-1 critical infrastructure partner for global trade.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Future -->
+                    <div class="timeline-item timeline-item-center">
+                        <div class="timeline-marker marker-future">
+                            <ion-icon name="infinite"></ion-icon>
+                        </div>
+                        <div class="timeline-content content-future">
+                            <h3>The Future</h3>
+                            <p>Continuing our tradition of innovation with AI-driven autonomous logistics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CTA ===== -->
+        <section class="cta-banner">
+            <div class="container">
+                <h2>Ready for a Strategic Partnership?</h2>
+                <p>Join the 500+ corporate clients who leverage our network for their global operations.</p>
+                <a href="contact.html" class="btn btn-primary">Start an Inquiry</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" style="margin-bottom: var(--sp-4);">
+                        <ion-icon name="cube-outline" class="logo-icon"></ion-icon>
+                        <span class="logo-text">GLOBAL<span>LOGISTICS</span></span>
+                    </a>
+                    <p>Driving global commerce through reliable logistics.</p>
+                    <div class="footer-social">
+                        <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="home-2.html">Enterprise</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Express</a></li>
+                        <li><a href="services.html">Freight</a></li>
+                        <li><a href="services.html">Warehousing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 GlobalLogistics. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

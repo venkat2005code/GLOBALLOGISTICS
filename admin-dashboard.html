@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard — GlobalLogistics</title>
+    <meta name="description"
+        content="Administrative control panel for managing fleet, users, and operations at GlobalLogistics.">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/responsive-fixes.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/responsive-fixes.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M448 341.37V170.61A32 32 0 00432.11 143l-152.11-88.42a32 32 0 00-32 0L95.89 143A32 32 0 0080 170.61v170.76a32 32 0 0015.89 27.61l152.11 88.42a32 32 0 0032 0l152.11-88.42A32 32 0 00448 341.37z' fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'/><path fill='none' stroke='%23E8A317' stroke-linecap='round' stroke-linejoin='round' stroke-width='32' d='M86.42 153.48l169.58 98.52 169.58-98.52M256 439.81V252'/></svg>">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <div class="dash-layout">
+
+        <!-- ===== SIDEBAR ===== -->
+        <aside id="dash-sidebar" class="dash-sidebar">
+            <div class="dash-sidebar-header">
+                <a href="index.html" class="logo">
+                    <ion-icon name="cube-outline" class="logo-icon"></ion-icon>
+                    <span class="logo-text">GLOBAL<span>LOGISTICS</span></span>
+                </a>
+            </div>
+
+            <nav class="dash-sidebar-nav">
+                <div class="dash-nav-label">Admin</div>
+                <a href="#" class="dash-nav-item active"><ion-icon name="stats-chart-outline"></ion-icon> Overview</a>
+                <a href="#" class="dash-nav-item"><ion-icon name="people-outline"></ion-icon> Users</a>
+                <a href="#" class="dash-nav-item"><ion-icon name="bus-outline"></ion-icon> Fleet</a>
+                <a href="#" class="dash-nav-item"><ion-icon name="cube-outline"></ion-icon> Shipments</a>
+                <a href="#" class="dash-nav-item"><ion-icon name="business-outline"></ion-icon> Warehouses</a>
+
+                <div class="dash-nav-label">Operations</div>
+                <a href="#" class="dash-nav-item"><ion-icon name="flag-outline"></ion-icon> Incidents</a>
+                <a href="#" class="dash-nav-item"><ion-icon name="pie-chart-outline"></ion-icon> Reports</a>
+                <a href="#" class="dash-nav-item"><ion-icon name="cog-outline"></ion-icon> System Settings</a>
+
+                <div class="dash-nav-label">Navigation</div>
+                <a href="index.html" class="dash-nav-item"><ion-icon name="home-outline"></ion-icon> Back to Site</a>
+            </nav>
+
+            <div class="dash-sidebar-footer">
+                <div class="dash-user-info">
+                    <div class="dash-user-avatar">AD</div>
+                    <div>
+                        <div class="dash-user-name">Admin User</div>
+                        <div class="dash-user-role">Super Admin</div>
+                    </div>
+                </div>
+                <a href="login.html" class="dash-logout"><ion-icon name="log-out-outline"></ion-icon> Logout</a>
+            </div>
+        </aside>
+
+        <!-- Overlay -->
+        <div id="dash-overlay" class="dash-overlay"></div>
+
+        <!-- ===== MAIN ===== -->
+        <div class="dash-main">
+
+            <!-- Topbar -->
+            <div class="dash-topbar">
+                <div style="display:flex; align-items:center; gap: var(--sp-3);">
+                    <button id="sidebar-toggle" class="sidebar-toggle-btn"><ion-icon
+                            name="menu-outline"></ion-icon></button>
+                    <h2>Admin Control Panel</h2>
+                </div>
+                <div class="dash-topbar-actions">
+                    <button id="theme-toggle" class="theme-toggle" title="Toggle Dark/Light Mode"
+                        style="color: var(--clr-text-mid);"><ion-icon name="moon-outline"></ion-icon></button>
+                    <button id="rtl-toggle" class="rtl-toggle" title="Toggle RTL/LTR"
+                        style="color: var(--clr-text-mid);"><ion-icon name="globe-outline"></ion-icon></button>
+                    <button title="Notifications"><ion-icon name="notifications-outline"></ion-icon></button>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="dash-content">
+
+                <!-- Stats -->
+                <div class="dash-stats-grid">
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-card-title">Total Revenue</div>
+                        <div class="dash-stat-card-value">$2.4M</div>
+                        <div class="dash-stat-card-change positive">+12.5% this month</div>
+                    </div>
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-card-title">Active Shipments</div>
+                        <div class="dash-stat-card-value">1,567</div>
+                        <div class="dash-stat-card-change positive">+8.2%</div>
+                    </div>
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-card-title">Total Users</div>
+                        <div class="dash-stat-card-value">3,842</div>
+                        <div class="dash-stat-card-change positive">+124 this month</div>
+                    </div>
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-card-title">Incidents (Open)</div>
+                        <div class="dash-stat-card-value">7</div>
+                        <div class="dash-stat-card-change negative">3 critical</div>
+                    </div>
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-card-title">Warehouse Capacity</div>
+                        <div class="dash-stat-card-value">84%</div>
+                        <div class="dash-stat-card-change positive">Stable</div>
+                    </div>
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-card-title">Avg Delivery Time</div>
+                        <div class="dash-stat-card-value">2.4 Days</div>
+                        <div class="dash-stat-card-change positive">-0.3 days</div>
+                    </div>
+                </div>
+
+                <!-- Revenue Chart + Notifications -->
+                <div class="dash-cards-grid" style="margin-bottom: var(--sp-8);">
+                    <!-- Revenue Chart -->
+                    <div class="dash-table-card">
+                        <div class="dash-table-header">
+                            <h3>Revenue Overview</h3>
+                            <span style="font-size: 0.8rem; color: var(--clr-text-mid);">Last 6 months</span>
+                        </div>
+                        <div style="padding: var(--sp-6); height: 300px;">
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Shipment Volume -->
+                    <div class="dash-table-card">
+                        <div class="dash-table-header">
+                            <h3>Weekly Volume</h3>
+                            <span style="font-size: 0.8rem; color: var(--clr-text-mid);">Live Data</span>
+                        </div>
+                        <div style="padding: var(--sp-6); height: 300px;">
+                            <canvas id="volumeChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-cards-grid" style="margin-bottom: var(--sp-8); grid-template-columns: 1fr 2fr;">
+                    <!-- Fleet Distribution -->
+                    <div class="dash-table-card">
+                        <div class="dash-table-header">
+                            <h3>Fleet Distribution</h3>
+                        </div>
+                        <div style="padding: var(--sp-6); height: 250px; position: relative;">
+                            <canvas id="fleetChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Notifications Panel (Moved here) -->
+                    <div class="dash-table-card">
+                        <div class="dash-table-header">
+                            <h3>Notifications</h3>
+                            <a href="#" class="card-link" style="margin:0;">View All <ion-icon
+                                    name="arrow-forward-outline"></ion-icon></a>
+                        </div>
+                        <div class="notification-list">
+                            <div class="notification-item notification-critical">
+                                <div class="notification-dot" style="background: #ef4444;"></div>
+                                <div>
+                                    <div class="notification-title">Shipment GL-78415 delayed — customs hold in
+                                        Singapore</div>
+                                    <div class="notification-time">12 min ago</div>
+                                </div>
+                            </div>
+                            <div class="notification-item">
+                                <div class="notification-dot" style="background: #f59e0b;"></div>
+                                <div>
+                                    <div class="notification-title">Fleet vehicle #A-203 maintenance scheduled</div>
+                                    <div class="notification-time">1 hour ago</div>
+                                </div>
+                            </div>
+                            <div class="notification-item">
+                                <div class="notification-dot" style="background: #10b981;"></div>
+                                <div>
+                                    <div class="notification-title">Monthly revenue target achieved — $2.4M</div>
+                                    <div class="notification-time">3 hours ago</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Delivery Performance + User Management -->
+                <div class="dash-cards-grid" style="margin-bottom: var(--sp-8);">
+                    <!-- Delivery Performance -->
+                    <div class="dash-table-card">
+                        <div class="dash-table-header">
+                            <h3>Delivery Performance</h3>
+                            <span style="font-size: 0.8rem; color: var(--clr-text-mid);">Last 30 days</span>
+                        </div>
+                        <div style="padding: var(--sp-6);">
+                            <div class="progress-item">
+                                <div class="progress-label"><span>On-Time Rate</span><span
+                                        class="progress-value">98.2%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 98.2%; background: #10b981;"></div>
+                                </div>
+                            </div>
+                            <div class="progress-item">
+                                <div class="progress-label"><span>Fleet Utilization</span><span
+                                        class="progress-value">87%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 87%; background: #3b82f6;"></div>
+                                </div>
+                            </div>
+                            <div class="progress-item">
+                                <div class="progress-label"><span>SLA Compliance</span><span
+                                        class="progress-value">99.1%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 99.1%; background: var(--clr-accent);">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="progress-item">
+                                <div class="progress-label"><span>Damage Rate</span><span
+                                        class="progress-value">0.3%</span></div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0.3%; background: #ef4444;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- User Management Summary -->
+                    <div class="dash-table-card">
+                        <div class="dash-table-header">
+                            <h3>User Management</h3>
+                            <a href="#" class="card-link" style="margin:0;">Manage <ion-icon
+                                    name="arrow-forward-outline"></ion-icon></a>
+                        </div>
+                        <table class="dash-table">
+                            <thead>
+                                <tr>
+                                    <th>Client</th>
+                                    <th>Plan</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>NovaTech Inc.</td>
+                                    <td>Enterprise</td>
+                                    <td><span class="badge badge-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>MedSupply Group</td>
+                                    <td>Enterprise</td>
+                                    <td><span class="badge badge-info">New</span></td>
+                                </tr>
+                                <tr>
+                                    <td>RetailHub Co.</td>
+                                    <td>Business</td>
+                                    <td><span class="badge badge-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>AutoFlux Ltd.</td>
+                                    <td>Enterprise</td>
+                                    <td><span class="badge badge-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>DataLink Corp.</td>
+                                    <td>Starter</td>
+                                    <td><span class="badge badge-warning">Trial</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Shipments + Fleet Tables -->
+                <div class="dash-cards-grid">
+                    <!-- Recent Shipments -->
+                    <div class="dash-table-card">
+                        <div class="dash-table-header">
+                            <h3>Recent Shipments</h3>
+                            <a href="#" class="card-link" style="margin:0;">View All <ion-icon
+                                    name="arrow-forward-outline"></ion-icon></a>
+                        </div>
+                        <table class="dash-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Route</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>GL-78432</td>
+                                    <td>NY → London</td>
+                                    <td><span class="badge badge-info">In Transit</span></td>
+                                </tr>
+                                <tr>
+                                    <td>GL-78430</td>
+                                    <td>LA → Dubai</td>
+                                    <td><span class="badge badge-success">Delivered</span></td>
+                                </tr>
+                                <tr>
+                                    <td>GL-78425</td>
+                                    <td>Chicago → Tokyo</td>
+                                    <td><span class="badge badge-warning">Processing</span></td>
+                                </tr>
+                                <tr>
+                                    <td>GL-78420</td>
+                                    <td>Miami → Frankfurt</td>
+                                    <td><span class="badge badge-success">Delivered</span></td>
+                                </tr>
+                                <tr>
+                                    <td>GL-78415</td>
+                                    <td>Seattle → Singapore</td>
+                                    <td><span class="badge badge-danger">Delayed</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Fleet Status -->
+                    <div class="dash-table-card">
+                        <div class="dash-table-header">
+                            <h3>Fleet Status</h3>
+                            <a href="#" class="card-link" style="margin:0;">Manage <ion-icon
+                                    name="arrow-forward-outline"></ion-icon></a>
+                        </div>
+                        <table class="dash-table">
+                            <thead>
+                                <tr>
+                                    <th>Vehicle</th>
+                                    <th>Region</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Truck #A-142</td>
+                                    <td>Northeast</td>
+                                    <td><span class="badge badge-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Van #B-087</td>
+                                    <td>Midwest</td>
+                                    <td><span class="badge badge-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Truck #A-203</td>
+                                    <td>West Coast</td>
+                                    <td><span class="badge badge-warning">Maintenance</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Van #C-015</td>
+                                    <td>Southeast</td>
+                                    <td><span class="badge badge-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Truck #A-340</td>
+                                    <td>Europe</td>
+                                    <td><span class="badge badge-info">In Transit</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div style="margin-top: var(--sp-8);">
+                    <h3 style="margin-bottom: var(--sp-4);">Administrative Actions</h3>
+                    <div class="quick-actions">
+                        <div class="quick-action-btn"><ion-icon name="person-add-outline"></ion-icon><span>Add
+                                User</span></div>
+                        <div class="quick-action-btn"><ion-icon name="bus-outline"></ion-icon><span>Add Vehicle</span>
+                        </div>
+                        <div class="quick-action-btn"><ion-icon name="analytics-outline"></ion-icon><span>Generate
+                                Report</span></div>
+                        <div class="quick-action-btn"><ion-icon name="flag-outline"></ion-icon><span>View
+                                Incidents</span></div>
+                        <div class="quick-action-btn"><ion-icon name="download-outline"></ion-icon><span>Export
+                                Data</span></div>
+                        <div class="quick-action-btn"><ion-icon name="people-circle-outline"></ion-icon><span>Manage
+                                Roles</span></div>
+                        <div class="quick-action-btn"><ion-icon name="server-outline"></ion-icon><span>System
+                                Logs</span></div>
+                        <div class="quick-action-btn"><ion-icon name="cloud-upload-outline"></ion-icon><span>Backup
+                                Data</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="assets/js/dashboard-charts.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        const sidebarToggle = document.getElementById('sidebar-toggle');
+        const sidebar = document.getElementById('dash-sidebar');
+        const overlay = document.getElementById('dash-overlay');
+
+        if (sidebarToggle && sidebar && overlay) {
+            sidebarToggle.addEventListener('click', () => {
+                sidebar.classList.toggle('active');
+                overlay.classList.toggle('active');
+            });
+            overlay.addEventListener('click', () => {
+                sidebar.classList.remove('active');
+                overlay.classList.remove('active');
+            });
+        }
+    </script>
+</body>
+
+</html>
