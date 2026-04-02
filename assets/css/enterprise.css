@@ -4,13 +4,18 @@
 
 .enterprise-hero {
     position: relative;
-    background: linear-gradient(135deg, rgba(10, 25, 47, 0.95) 0%, rgba(23, 42, 69, 0.9) 100%),
+    background: linear-gradient(135deg, rgba(var(--clr-navy-rgb, 11, 29, 58), 0.95) 0%, rgba(var(--clr-navy-rgb, 11, 29, 58), 0.8) 100%),
         url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop');
     background-size: cover;
     background-position: center;
     color: var(--clr-white-fixed);
     padding: var(--sp-24) 0 var(--sp-20);
     margin-top: var(--header-h);
+}
+
+[data-theme="light"] .enterprise-hero {
+    background: linear-gradient(135deg, rgba(11, 29, 58, 0.85) 0%, rgba(11, 29, 58, 0.7) 100%),
+        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop');
 }
 
 .enterprise-hero-grid {
@@ -62,23 +67,33 @@
 
 /* Network Map */
 .network-section {
-    background: var(--clr-navy-fixed);
+    background: var(--clr-surface);
     padding: var(--sp-20) 0;
     text-align: center;
+    color: var(--clr-text);
+}
+
+[data-theme="dark"] .network-section {
+    background: var(--clr-navy-mid);
     color: var(--clr-white-fixed);
 }
 
 .network-map {
     margin-top: var(--sp-10);
     height: 500px;
-    background: #061121;
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: var(--clr-white);
+    border: 1px solid var(--clr-border-light);
     border-radius: var(--radius-lg);
     position: relative;
     overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+[data-theme="dark"] .network-map {
+    background: #061121;
+    border-color: rgba(255, 255, 255, 0.05);
 }
 
 .network-svg {
@@ -121,11 +136,14 @@
     font-weight: 800;
     color: var(--clr-accent);
 }
-
 .stat-txt {
     font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 1px;
+    color: var(--clr-text-mid);
+}
+
+[data-theme="dark"] .stat-txt {
     color: rgba(255, 255, 255, 0.6);
 }
 
@@ -150,10 +168,15 @@
 
 /* Large Enterprise KPI Metrics */
 .enterprise-kpi-grid {
-    background: var(--clr-navy);
+    background: var(--clr-surface-alt);
     padding: var(--sp-16) 0;
-    color: var(--clr-white-fixed);
+    color: var(--clr-text);
     text-align: center;
+}
+
+[data-theme="dark"] .enterprise-kpi-grid {
+    background: var(--clr-navy);
+    color: var(--clr-white-fixed);
 }
 
 .enterprise-kpi-grid .container {
@@ -182,6 +205,10 @@
     text-transform: uppercase;
     letter-spacing: 2px;
     font-weight: 700;
+    color: var(--clr-text-mid);
+}
+
+[data-theme="dark"] .kpi-label {
     color: rgba(255, 255, 255, 0.6);
 }
 

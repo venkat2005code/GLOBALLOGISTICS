@@ -6,12 +6,34 @@
 
 .about-image-wrapper {
     width: 100%;
-    aspect-ratio: 4/3;
+    aspect-ratio: 16/9; /* Standardized aspect ratio */
     border-radius: var(--radius-lg);
     overflow: hidden;
     box-shadow: var(--shadow-md);
     border: 1px solid var(--clr-border-light);
     display: flex;
+    background: var(--clr-surface-alt);
+    position: relative;
+}
+
+.about-image-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.05),
+        transparent
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+    z-index: 0;
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
 }
 
 .about-img {
@@ -472,6 +494,24 @@
     height: 120px;
     margin: 0 auto var(--sp-6);
     position: relative;
+    background: var(--clr-surface-alt);
+    border-radius: 50%;
+}
+
+.leader-avatar-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.05),
+        transparent
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+    border-radius: 50%;
+    z-index: 0;
 }
 
 .leader-avatar {
@@ -497,6 +537,8 @@
     height: 100%;
     object-fit: cover;
     display: block;
+    position: relative;
+    z-index: 1; /* Sit above shimmer */
 }
 
 .leader-card:hover .leader-avatar {
